@@ -41,7 +41,7 @@ export default function LessonPage() {
   const [isError, setIsError] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
 
-  // 1. ДОДАЙ ЦЮ ФУНКЦІЮ (визначаємо мову за посиланням)
+  // 1. визначаємо мову за посиланням
   const getLanguage = () => {
     if (slug?.includes('python')) return 'python';
     if (slug?.includes('cpp')) return 'cpp';

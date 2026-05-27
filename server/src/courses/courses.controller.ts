@@ -13,13 +13,11 @@ export class CoursesController {
     return this.coursesService.findAll();
   }
 
-  // Цей метод повинен бути ВИЩЕ, ніж :slug
   @Get('leaderboard')
   async getLeaderboard() {
     return this.coursesService.getLeaderboards();
   }
 
-  // Цей метод теж повинен бути ВИЩЕ, ніж :slug
   @UseGuards(AuthGuard('jwt'))
   @Get('my') 
   async getUserCourses(@Request() req) {

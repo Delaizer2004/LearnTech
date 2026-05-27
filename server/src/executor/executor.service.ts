@@ -44,7 +44,7 @@ export class ExecutorService {
            
            return { stdout, stderr };
        } catch (e) {
-           return { stdout: '', stderr: e.message }; // Помилка компіляції
+           return { stdout: '', stderr: (e as Error).message }; // Помилка компіляції
        }
     } else {
       // За замовчуванням JavaScript
@@ -61,7 +61,7 @@ export class ExecutorService {
       const { stdout, stderr } = await execPromise(command);
       return { stdout, stderr };
     } catch (error) {
-      return { stdout: '', stderr: error.message };
+      return { stdout: '', stderr: (error as Error).message };
     } finally {
       // Видаляємо файл після виконання (для JS/Python)
       if (language !== 'cpp' && fs.existsSync(fileName)) {

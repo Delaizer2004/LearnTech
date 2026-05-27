@@ -7,8 +7,6 @@ export class ExecutorController {
 
   @Post()
   runCode(@Body() body: { code: string; language?: string }) {
-    // 1. Змінено executeCode -> execute
-    // 2. Додано передачу body.language, щоб працював Python/C++
     return this.executorService.execute(body.code, body.language);
   }
 }

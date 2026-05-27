@@ -22,7 +22,7 @@ export default function Navbar() {
               <Code2 className="text-white h-6 w-6" />
             </div>
             <span className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-cyan-500 dark:from-blue-400 dark:to-cyan-300">
-              CodeMaster
+              LearnTech
             </span>
           </Link>
 
